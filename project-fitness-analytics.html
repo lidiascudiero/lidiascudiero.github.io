@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Fitness Analytics | Lidia Scudiero</title>
+
+  <meta
+    name="description"
+    content="Fitness Analytics: an independent project in active development by Lidia Scudiero, combining workout analytics, structured exercise data and experimental movement feedback."
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900"
+    rel="stylesheet"
+  />
+
+  <style>
+    .fitness-page h1,
+    .fitness-page h2,
+    .fitness-page h3 {
+      text-transform: none;
+      letter-spacing: normal;
+    }
+
+    #overview {
+      scroll-margin-top: 12rem;
+    }
+
+    .fitness-page a:focus-visible,
+    .fitness-page button:focus-visible {
+      outline: 3px solid #e0afee;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+
+<body class="fitness-page">
+
+  <header class="header">
+    <div class="header__content">
+
+      <a href="./index.html" class="header__logo-container">
+        <div class="header__logo-img-cont">
+          <img
+            src="./assets/png/lidia-scudiero.png"
+            alt="Lidia Scudiero"
+            class="header__logo-img"
+          />
+        </div>
+        <span class="header__logo-sub">Lidia Scudiero</span>
+      </a>
+
+      <nav class="header__main" aria-label="Main navigation">
+        <ul class="header__links">
+          <li class="header__link-wrapper">
+            <a href="./index.html" class="header__link">Home</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./index.html#about" class="header__link">About</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./index.html#projects" class="header__link">Projects</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./index.html#contact" class="header__link">Contact</a>
+          </li>
+        </ul>
+
+        <button
+          type="button"
+          class="header__main-ham-menu-cont"
+          aria-label="Toggle navigation"
+          style="background: transparent;"
+        >
+          <img
+            src="./assets/svg/ham-menu.svg"
+            alt=""
+            class="header__main-ham-menu"
+          />
+          <img
+            src="./assets/svg/ham-menu-close.svg"
+            alt=""
+            class="header__main-ham-menu-close d-none"
+          />
+        </button>
+      </nav>
+    </div>
+
+    <nav class="header__sm-menu" aria-label="Mobile navigation">
+      <div class="header__sm-menu-content">
+        <ul class="header__sm-menu-links">
+          <li class="header__sm-menu-link">
+            <a href="./index.html">Home</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./index.html#about">About</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./index.html#projects">Projects</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./index.html#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="project-cs-hero">
+      <div class="project-cs-hero__content">
+
+        <h1 class="heading-primary">Fitness Analytics</h1>
+
+        <div class="project-cs-hero__info">
+          <p class="text-primary">
+            <strong>In active development</strong>
+          </p>
+          <p class="text-primary">
+            From workout records to a clearer view of training progression.
+          </p>
+        </div>
+
+        <div class="project-cs-hero__cta">
+          <a href="#overview" class="btn btn--bg">
+            Explore the project
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="project-details">
+      <div class="main-container">
+        <div class="project-details__content">
+
+          <div class="project-details__showcase-img-cont">
+            <img
+              src="./assets/jpeg/project_fit.jpg"
+              alt="Fitness Analytics project overview"
+              class="project-details__showcase-img"
+              style="display: block; width: 100%; height: auto;"
+            />
+          </div>
+
+          <div class="project-details__content-main">
+
+            <div class="project-details__desc">
+              <p class="project-details__desc-para">
+                <strong>Project:</strong> Independent development<br />
+                <strong>My focus:</strong> Data, analytics and product<br />
+                <strong>Status:</strong> Private working prototype
+              </p>
+            </div>
+
+            <section id="overview" class="project-details__desc">
+              <h2 class="project-details__content-title">
+                Project overview
+              </h2>
+
+              <p class="project-details__desc-para">
+                Workout logs capture sets, repetitions and load, but
+                understanding what changes over time requires consistent
+                data and useful context. I am building
+                <strong>Fitness Analytics</strong> to connect everyday
+                workout tracking with interactive views of training
+                progression in a mobile-friendly application.
+              </p>
+
+              <p class="project-details__desc-para">
+                This is an ongoing independent project where I work across
+                <strong>
+                  data preparation, analytical logic, interface design
+                  and implementation
+                </strong>.
+                My background in cognitive neuroscience informs my interest
+                in movement and feedback, while the development process
+                focuses on making recorded data understandable and keeping
+                the limits of automated interpretation visible.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                What I am building
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>Workout tracking:</strong>
+                editable plans, session records and practical controls
+                for use during training.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Interactive analytics:</strong>
+                views of load, volume, session history and exercise
+                progression, with attention to missing data
+                and chronological ordering.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Structured exercise information:</strong>
+                consistent exercise identities, catalog-based muscle views
+                and concise instructions in Italian and English.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Experimental movement feedback:</strong>
+                optional on-device pose estimation, repetition counting
+                for supported movements and spoken cues.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Mobile use:</strong>
+                an installable web experience with local storage,
+                offline support and account-based synchronization.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                My workflow
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>1. Start with the training experience.</strong>
+                I translate practical needs into specific behaviours:
+                correcting a logged set, preserving a rest timer,
+                finding an exercise or reading a chart on a phone.
+                These interactions guide the scope of each iteration.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>2. Make the data consistent.</strong>
+                I organise exercise identities, workout records and
+                instructional content, retain source references and
+                handle ambiguous exercise variants explicitly.
+                Missing information stays distinct from a measured zero.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>3. Build and inspect the analysis.</strong>
+                I implement the calculations behind progression and
+                training-load views, check how sessions are grouped
+                and ordered, and connect each visualization to the
+                records it summarises.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>4. Integrate feedback with clear limits.</strong>
+                I bring together the interface, exercise content,
+                voice cues and optional camera features.
+                Camera feedback is limited to observable signals
+                supported by each movement profile;
+                uncertain tracking remains visible.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>5. Test, release privately and refine.</strong>
+                I use automated browser checks and controlled examples
+                to test calculations, language changes, offline behaviour
+                and workout flows. Private releases and feedback from
+                mobile use guide the next changes, with desktop tests
+                kept separate from physical-device validation.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                Tech stack
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>Interface and visualization</strong>
+              </p>
+
+              <div class="skills">
+                <div class="skills__skill">HTML</div>
+                <div class="skills__skill">CSS</div>
+                <div class="skills__skill">JavaScript</div>
+                <div class="skills__skill">Chart.js</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                Responsive workout flows and interactive analytical views.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Data preparation and checks</strong>
+              </p>
+
+              <div class="skills">
+                <div class="skills__skill">Python</div>
+                <div class="skills__skill">Structured JSON</div>
+                <div class="skills__skill">Playwright</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                Content preparation, consistency checks
+                and browser regression tests.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Movement and offline use</strong>
+              </p>
+
+              <div class="skills">
+                <div class="skills__skill">MediaPipe Pose</div>
+                <div class="skills__skill">Service Workers</div>
+                <div class="skills__skill">Browser Storage</div>
+                <div class="skills__skill">Progressive Web App</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                On-device movement experiments
+                and an installable Progressive Web App.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Backend and delivery</strong>
+              </p>
+
+              <div class="skills">
+                <div class="skills__skill">Supabase</div>
+                <div class="skills__skill">PostgreSQL</div>
+                <div class="skills__skill">TypeScript</div>
+                <div class="skills__skill">Deno</div>
+                <div class="skills__skill">Git</div>
+                <div class="skills__skill">Cloudflare Pages</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                Account services, synchronization
+                and controlled private releases.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Android and wearable exploration</strong>
+              </p>
+
+              <div class="skills">
+                <div class="skills__skill">Kotlin</div>
+                <div class="skills__skill">Android</div>
+                <div class="skills__skill">Wear OS</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                Companion components under development;
+                wearable validation is still pending.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                Where the project stands
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>
+                  I am still actively working on this project.
+                </strong>
+                A private working prototype brings together workout
+                tracking, analytics and exercise information.
+                Current work focuses on mobile usability, bilingual
+                content, reliable updates and the evaluation of
+                optional movement feedback.
+              </p>
+
+              <p class="project-details__desc-para">
+                Camera features remain experimental and exercise-dependent.
+                Muscle views describe catalog information, rather than
+                measured muscle activation. Broader device and wearable
+                testing is still needed; the application is not a
+                clinically validated assessment tool.
+              </p>
+
+              <p class="project-details__desc-para">
+                This page shares the project direction and development
+                approach. Source code and application access remain private.
+              </p>
+            </section>
+
+            <div class="project-details__links">
+              <h2 class="project-details__content-title">
+                Let’s connect
+              </h2>
+
+              <a
+                href="./index.html#contact"
+                class="btn btn--med btn--theme project-details__links-btn"
+              >
+                Contact me
+              </a>
+
+              <a
+                href="./index.html#projects"
+                class="btn btn--med btn--theme-inv project-details__links-btn"
+              >
+                Back to projects
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="main-container">
+      <div class="main-footer__upper">
+
+        <div class="main-footer__row main-footer__row-1">
+          <h2 class="heading heading-sm main-footer__heading-sm">
+            Social
+          </h2>
+
+          <div class="main-footer__social-cont">
+            <a
+              href="https://www.linkedin.com/in/lidia-scudiero-413372354/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="main-footer__icon"
+                src="./assets/png/linkedin-ico.png"
+                alt="LinkedIn"
+              />
+            </a>
+
+            <a
+              href="https://github.com/lidiascudiero"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="main-footer__icon"
+                src="./assets/png/github-ico.png"
+                alt="GitHub"
+              />
+            </a>
+
+            <a
+              href="https://www.youtube.com/@LidiaScudiero"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="main-footer__icon main-footer__icon--mr-none"
+                src="./assets/png/yt-ico.png"
+                alt="YouTube"
+              />
+            </a>
+          </div>
+        </div>
+
+        <div class="main-footer__row main-footer__row-2">
+          <h2 class="heading heading-sm text-lt">
+            Lidia Scudiero
+          </h2>
+
+          <p class="main-footer__short-desc">
+            Data Scientist with a background in Cognitive Neuroscience,
+            building interpretable AI and data-driven solutions
+            for complex real-world systems.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="main-footer__lower">
+        © Copyright 2026. Made by Lidia Scudiero
+      </div>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+
+</body>
+</html>
