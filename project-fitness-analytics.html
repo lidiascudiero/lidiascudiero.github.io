@@ -4,28 +4,74 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Fitness Analytics | Lidia Scudiero</title>
-
+  <title>Fitness Analytics — Exercise Science Knowledge Engineering and AI-Assisted Application | Lidia Scudiero</title>
   <meta
     name="description"
-    content="Fitness Analytics: an independent project in active development by Lidia Scudiero, combining workout analytics, structured exercise data and experimental movement feedback."
+    content="An independent exercise-science knowledge engineering project combining heterogeneous datasets, document extraction, a Neo4j editorial workflow and source-traceable content with an offline-first fitness application."
   />
 
   <link rel="stylesheet" href="./css/style.css" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900"
-    rel="stylesheet"
-  />
-
   <style>
+    .fitness-page {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+    }
+
     .fitness-page h1,
     .fitness-page h2,
     .fitness-page h3 {
       text-transform: none;
       letter-spacing: normal;
+    }
+
+    .fitness-page .project-cs-hero {
+      height: auto;
+      min-height: 65vh;
+      padding: 18rem 2rem 9rem;
+    }
+
+    .fitness-page .project-cs-hero__content {
+      position: static;
+      top: auto;
+      left: auto;
+      transform: none;
+      width: 100%;
+      max-width: 105rem;
+      margin: 0 auto;
+    }
+
+    .fitness-page .project-title {
+      font-size: clamp(2.8rem, 4.5vw, 5.6rem);
+      font-weight: 700;
+      line-height: 1.2;
+      text-transform: none;
+      letter-spacing: normal;
+      overflow-wrap: break-word;
+      text-wrap: balance;
+    }
+
+    .fitness-page .project-cs-hero__info {
+      margin-top: 3rem;
+    }
+
+    .fitness-page .project-details__desc {
+      margin-bottom: 4rem;
+    }
+
+    .fitness-page .knowledge-flow {
+      margin: 2rem 0;
+      padding: 2rem;
+      border-left: 4px solid #7843e9;
+      background: #f5f2fc;
+      color: #333;
+      font-size: 1.8rem;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .fitness-page .skills {
+      margin-bottom: 2rem;
     }
 
     #overview {
@@ -34,26 +80,31 @@
 
     .fitness-page a:focus-visible,
     .fitness-page button:focus-visible {
-      outline: 3px solid #e0afee;
+      outline: 3px solid #7843e9;
       outline-offset: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .fitness-page .project-cs-hero {
+        padding-top: 14rem;
+        padding-bottom: 6rem;
+      }
     }
   </style>
 </head>
 
 <body class="fitness-page">
-
   <header class="header">
     <div class="header__content">
-
       <a href="./index.html" class="header__logo-container">
         <div class="header__logo-img-cont">
           <img
             src="./assets/png/lidia-scudiero.png"
-            alt="Lidia Scudiero"
+            alt="Lidia scudiero"
             class="header__logo-img"
           />
         </div>
-        <span class="header__logo-sub">Lidia Scudiero</span>
+        <span class="header__logo-sub">Lidia scudiero</span>
       </a>
 
       <nav class="header__main" aria-label="Main navigation">
@@ -113,284 +164,361 @@
   </header>
 
   <main>
-
-    <section class="project-cs-hero">
+    <section class="project-cs-hero" aria-labelledby="project-title">
       <div class="project-cs-hero__content">
-
-        <h1 class="heading-primary">Fitness Analytics</h1>
+        <h1 id="project-title" class="heading-primary project-title">
+          Fitness analytics exercise science knowledge engineering and AI-assisted application
+        </h1>
 
         <div class="project-cs-hero__info">
           <p class="text-primary">
-            <strong>In active development</strong>
+            <strong>Independent project · active development</strong>
           </p>
           <p class="text-primary">
-            From workout records to a clearer view of training progression.
+            Connecting exercise datasets and reference-book content through
+            structured knowledge, source provenance and a working fitness application.
           </p>
         </div>
 
         <div class="project-cs-hero__cta">
-          <a href="#overview" class="btn btn--bg">
-            Explore the project
-          </a>
+          <a href="#overview" class="btn btn--bg">Explore case study</a>
         </div>
-
       </div>
     </section>
 
     <section class="project-details">
       <div class="main-container">
         <div class="project-details__content">
-
           <div class="project-details__showcase-img-cont">
             <img
               src="./assets/jpeg/project_fit.jpg"
-              alt="Fitness Analytics project overview"
+              alt="Fitness analytics application interface and training dashboard"
               class="project-details__showcase-img"
               style="display: block; width: 100%; height: auto;"
+              decoding="async"
             />
           </div>
 
           <div class="project-details__content-main">
-
             <div class="project-details__desc">
               <p class="project-details__desc-para">
-                <strong>Project:</strong> Independent development<br />
-                <strong>My focus:</strong> Data, analytics and product<br />
-                <strong>Status:</strong> Private working prototype
+                <strong>Type:</strong> Independent knowledge engineering and application project<br />
+                <strong>Role:</strong> Domain modeling, data integration,
+                AI-assisted development, analytics and application prototyping<br />
+                <strong>Domain:</strong> Exercise science and fitness<br />
+                <strong>Status:</strong> Active development · private working prototype
               </p>
             </div>
 
             <section id="overview" class="project-details__desc">
-              <h2 class="project-details__content-title">
-                Project overview
-              </h2>
+              <h2 class="project-details__content-title">Project overview</h2>
 
               <p class="project-details__desc-para">
-                Workout logs capture sets, repetitions and load, but
-                understanding what changes over time requires consistent
-                data and useful context. I am building
-                <strong>Fitness Analytics</strong> to connect everyday
-                workout tracking with interactive views of training
-                progression in a mobile-friendly application.
+                <strong>Fitness analytics</strong>
+                connects exercise-science knowledge with everyday training.
+                The project brings together heterogeneous exercise datasets,
+                reference-book passages and instructional content, then makes
+                that information usable through workout tracking, progression
+                analytics and bilingual guidance.
               </p>
 
               <p class="project-details__desc-para">
-                This is an ongoing independent project where I work across
-                <strong>
-                  data preparation, analytical logic, interface design
-                  and implementation
-                </strong>.
-                My background in cognitive neuroscience informs my interest
-                in movement and feedback, while the development process
-                focuses on making recorded data understandable and keeping
-                the limits of automated interpretation visible.
-              </p>
-            </section>
-
-            <section class="project-details__desc">
-              <h2 class="project-details__content-title">
-                What I am building
-              </h2>
-
-              <p class="project-details__desc-para">
-                <strong>Workout tracking:</strong>
-                editable plans, session records and practical controls
-                for use during training.
+                A central engineering challenge is preserving meaning across
+                sources: similar exercise names can refer to different
+                equipment, grips or movement variants. I work on
+                <strong>exercise identity, structured relationships and source
+                traceability</strong> so that guidance remains attached to the
+                appropriate record.
               </p>
 
               <p class="project-details__desc-para">
-                <strong>Interactive analytics:</strong>
-                views of load, volume, session history and exercise
-                progression, with attention to missing data
-                and chronological ordering.
-              </p>
-
-              <p class="project-details__desc-para">
-                <strong>Structured exercise information:</strong>
-                consistent exercise identities, catalog-based muscle views
-                and concise instructions in Italian and English.
-              </p>
-
-              <p class="project-details__desc-para">
-                <strong>Experimental movement feedback:</strong>
-                optional on-device pose estimation, repetition counting
-                for supported movements and spoken cues.
-              </p>
-
-              <p class="project-details__desc-para">
-                <strong>Mobile use:</strong>
-                an installable web experience with local storage,
-                offline support and account-based synchronization.
+                Drawing on my background in cognitive neuroscience and data
+                science, I am developing the project across knowledge modeling,
+                Python data workflows, critical evaluation of AI-generated
+                outputs and implementation of a working application.
               </p>
             </section>
 
             <section class="project-details__desc">
               <h2 class="project-details__content-title">
-                My workflow
+                Knowledge engineering and data integration
               </h2>
 
               <p class="project-details__desc-para">
-                <strong>1. Start with the training experience.</strong>
-                I translate practical needs into specific behaviours:
-                correcting a logged set, preserving a rest timer,
-                finding an exercise or reading a chart on a phone.
-                These interactions guide the scope of each iteration.
+                <strong>Heterogeneous dataset integration:</strong>
+                harmonized records into a current application catalog of
+                <strong>1,620 exercises</strong>. Source identifiers and
+                variant distinctions support consistent instructions,
+                historical records and exercise alternatives.
               </p>
 
               <p class="project-details__desc-para">
-                <strong>2. Make the data consistent.</strong>
-                I organise exercise identities, workout records and
-                instructional content, retain source references and
-                handle ambiguous exercise variants explicitly.
-                Missing information stays distinct from a measured zero.
+                <strong>Domain modeling:</strong>
+                organized exercise identities, movement families, equipment,
+                muscle mappings and instructional metadata. Ambiguous
+                associations are investigated rather than resolved solely
+                through name similarity.
               </p>
 
               <p class="project-details__desc-para">
-                <strong>3. Build and inspect the analysis.</strong>
-                I implement the calculations behind progression and
-                training-load views, check how sessions are grouped
-                and ordered, and connect each visualization to the
-                records it summarises.
+                <strong>Document extraction and source anchoring:</strong>
+                worked with PDF reference material to associate instructional
+                passages with exercise variants and general training topics.
+                The editorial data preserves document references, page
+                locations and content hashes.
               </p>
 
               <p class="project-details__desc-para">
-                <strong>4. Integrate feedback with clear limits.</strong>
-                I bring together the interface, exercise content,
-                voice cues and optional camera features.
-                Camera feedback is limited to observable signals
-                supported by each movement profile;
-                uncertain tracking remains visible.
+                <strong>Neo4j editorial workflow:</strong>
+                implemented graph relationships connecting catalog exercises,
+                editorial claims, source passages and releases. Python and
+                Cypher support publication and retrieval within this workflow.
               </p>
 
+              <div class="knowledge-flow" aria-label="Editorial knowledge relationships">
+                <strong>Exercise / variant</strong>
+                → <strong>Instructional claim</strong>
+                → <strong>Source passage</strong><br />
+                <strong>Editorial release</strong>
+                → <strong>Published claims</strong>
+              </div>
+
               <p class="project-details__desc-para">
-                <strong>5. Test, release privately and refine.</strong>
-                I use automated browser checks and controlled examples
-                to test calculations, language changes, offline behaviour
-                and workout flows. Private releases and feedback from
-                mobile use guide the next changes, with desktop tests
-                kept separate from physical-device validation.
+                <strong>Provenance and review states:</strong>
+                source checks, human approval and clinical validation are
+                recorded as distinct concepts. Automated checks do not
+                silently become expert approval, and publication remains
+                separate from candidate generation.
               </p>
             </section>
 
             <section class="project-details__desc">
               <h2 class="project-details__content-title">
-                Tech stack
+                Responsible use of generative AI
               </h2>
 
               <p class="project-details__desc-para">
-                <strong>Interface and visualization</strong>
+                Explored structured extraction with
+                <strong>LangExtract and local language models through
+                Ollama</strong>, alongside document-retrieval and editorial
+                tooling. Model outputs are treated as candidates to inspect
+                against the original passage and exercise identity.
               </p>
 
+              <p class="project-details__desc-para">
+                Extraction experiments exposed incorrect equipment
+                translations and unusable instructional fields. Unsuitable
+                outputs were withheld from publication. These experiments
+                informed the separation between
+                <strong>extraction, identity matching, review and release</strong>.
+              </p>
+
+              <p class="project-details__desc-para">
+                The application combines dataset instructions, documented
+                editorial summaries and supplementary book passages while
+                retaining their different origins. It does not attribute
+                the entire catalog to the reference books or present all
+                content as human-validated.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                From structured knowledge to a working application
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>Versioned knowledge delivery:</strong>
+                instructional content is distributed in versioned data
+                packages with source metadata and integrity checks.
+                The mobile application can display and read its available
+                guidance without querying Neo4j or running a language model
+                during the workout.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Workout and plan tracking:</strong>
+                editable routines, set-by-set repetition and weight logging,
+                session history and rest timers connect the knowledge layer
+                to practical training workflows.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Dashboard and progression analytics:</strong>
+                interactive charts expose training volume, load and exercise
+                trends. Calculations preserve chronological ordering and
+                distinguish missing observations from recorded zeros.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Bilingual guidance:</strong>
+                Italian and English instructions and local voice playback
+                remain associated with the selected exercise and its sources.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Offline-first delivery and cloud synchronization:</strong>
+                a progressive web application and Android package support
+                local use. Supabase/PostgreSQL handles authentication and
+                personal training data, separately from the editorial graph.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>Experimental AI vision:</strong>
+                on-device pose estimation supports repetition counting and
+                limited movement feedback for configured exercise profiles.
+                Manual counting and duration tracking remain available where
+                automatic analysis is unsuitable.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                Engineering workflow
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>1. Inspect and reconcile source data.</strong>
+                Examine original fields, preserve identifiers and distinguish
+                genuine exercise variants from duplicate or misleading records.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>2. Structure knowledge and preserve provenance.</strong>
+                connect instructions to exercise identities and supporting
+                passages, with explicit source and review metadata.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>3. Evaluate AI-generated candidates.</strong>
+                Check extracted information against source context and reject
+                unsupported associations before publication.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>4. Publish versioned application content.</strong>
+                Keep editorial knowledge and personal training records
+                separate, while delivering consistent data to the interface
+                and voice system.
+              </p>
+
+              <p class="project-details__desc-para">
+                <strong>5. Verify the resulting behavior.</strong>
+                Use Python checks, browser automation and controlled fixtures
+                to inspect identity consistency, source references,
+                localization, analytical calculations and offline workflows.
+                Device testing and human movement validation are tracked
+                separately from software checks.
+              </p>
+            </section>
+
+            <section class="project-details__desc">
+              <h2 class="project-details__content-title">
+                Tools and tech stack
+              </h2>
+
+              <p class="project-details__desc-para">
+                <strong>Knowledge engineering and data processing</strong>
+              </p>
+              <div class="skills">
+                <div class="skills__skill">Python</div>
+                <div class="skills__skill">Neo4j</div>
+                <div class="skills__skill">Cypher</div>
+                <div class="skills__skill">Structured JSON</div>
+                <div class="skills__skill">PDF text extraction</div>
+                <div class="skills__skill">Source provenance</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                <strong>Document and LLM-assisted extraction experiments</strong>
+              </p>
+              <div class="skills">
+                <div class="skills__skill">LangExtract</div>
+                <div class="skills__skill">Ollama</div>
+                <div class="skills__skill">Qwen</div>
+                <div class="skills__skill">Open notebook</div>
+              </div>
+
+              <p class="project-details__desc-para">
+                <strong>Application and data visualization</strong>
+              </p>
               <div class="skills">
                 <div class="skills__skill">HTML</div>
                 <div class="skills__skill">CSS</div>
                 <div class="skills__skill">JavaScript</div>
                 <div class="skills__skill">Chart.js</div>
+                <div class="skills__skill">Progressive web app</div>
+                <div class="skills__skill">Service workers</div>
               </div>
 
               <p class="project-details__desc-para">
-                Responsive workout flows and interactive analytical views.
+                <strong>Backend, deployment and verification</strong>
               </p>
-
-              <p class="project-details__desc-para">
-                <strong>Data preparation and checks</strong>
-              </p>
-
-              <div class="skills">
-                <div class="skills__skill">Python</div>
-                <div class="skills__skill">Structured JSON</div>
-                <div class="skills__skill">Playwright</div>
-              </div>
-
-              <p class="project-details__desc-para">
-                Content preparation, consistency checks
-                and browser regression tests.
-              </p>
-
-              <p class="project-details__desc-para">
-                <strong>Movement and offline use</strong>
-              </p>
-
-              <div class="skills">
-                <div class="skills__skill">MediaPipe Pose</div>
-                <div class="skills__skill">Service Workers</div>
-                <div class="skills__skill">Browser Storage</div>
-                <div class="skills__skill">Progressive Web App</div>
-              </div>
-
-              <p class="project-details__desc-para">
-                On-device movement experiments
-                and an installable Progressive Web App.
-              </p>
-
-              <p class="project-details__desc-para">
-                <strong>Backend and delivery</strong>
-              </p>
-
               <div class="skills">
                 <div class="skills__skill">Supabase</div>
                 <div class="skills__skill">PostgreSQL</div>
                 <div class="skills__skill">TypeScript</div>
                 <div class="skills__skill">Deno</div>
+                <div class="skills__skill">Cloudflare pages</div>
                 <div class="skills__skill">Git</div>
-                <div class="skills__skill">Cloudflare Pages</div>
+                <div class="skills__skill">Playwright</div>
               </div>
 
               <p class="project-details__desc-para">
-                Account services, synchronization
-                and controlled private releases.
+                <strong>Movement analysis and wearable prototyping</strong>
               </p>
-
-              <p class="project-details__desc-para">
-                <strong>Android and wearable exploration</strong>
-              </p>
-
               <div class="skills">
+                <div class="skills__skill">MediaPipe pose</div>
                 <div class="skills__skill">Kotlin</div>
                 <div class="skills__skill">Android</div>
                 <div class="skills__skill">Wear OS</div>
               </div>
 
               <p class="project-details__desc-para">
-                Companion components under development;
-                wearable validation is still pending.
+                Camera-based movement experiments and an early wearable
+                sensor-acquisition module. Automatic smartwatch exercise
+                recognition remains a planned extension.
               </p>
             </section>
 
             <section class="project-details__desc">
               <h2 class="project-details__content-title">
-                Where the project stands
+                Current status and next steps
               </h2>
 
               <p class="project-details__desc-para">
                 <strong>
-                  I am still actively working on this project.
+                  A private working prototype connects curated exercise
+                  content, workout tracking and progression analytics.
                 </strong>
-                A private working prototype brings together workout
-                tracking, analytics and exercise information.
-                Current work focuses on mobile usability, bilingual
-                content, reliable updates and the evaluation of
-                optional movement feedback.
+                The project includes a Neo4j editorial publication workflow,
+                source-linked instructional packages and an offline-capable
+                mobile application.
               </p>
 
               <p class="project-details__desc-para">
-                Camera features remain experimental and exercise-dependent.
-                Muscle views describe catalog information, rather than
-                measured muscle activation. Broader device and wearable
-                testing is still needed; the application is not a
-                clinically validated assessment tool.
+                Current development focuses on improving editorial coverage,
+                strengthening the connection between source material and
+                application behavior, and evaluating movement analysis on
+                real devices. 
               </p>
 
               <p class="project-details__desc-para">
-                This page shares the project direction and development
-                approach. Source code and application access remain private.
+                Future work includes more formal schema documentation and
+                broader wearable support. Automated source checks and
+                software tests are distinguished from expert review and
+                clinical validation; the application is not a diagnostic tool.
+              </p>
+
+              <p class="project-details__desc-para" style="font-weight: 600;">
+                The codebase and live prototype remain private.
+                I welcome discussions about the graph model, data integration,
+                extraction experiments and application architecture.
               </p>
             </section>
 
             <div class="project-details__links">
-              <h2 class="project-details__content-title">
-                Let’s connect
-              </h2>
+              <h2 class="project-details__content-title">Let’s connect</h2>
 
               <a
                 href="./index.html#contact"
@@ -406,7 +534,6 @@
                 Back to projects
               </a>
             </div>
-
           </div>
         </div>
       </div>
@@ -416,22 +543,20 @@
   <footer class="main-footer">
     <div class="main-container">
       <div class="main-footer__upper">
-
         <div class="main-footer__row main-footer__row-1">
-          <h2 class="heading heading-sm main-footer__heading-sm">
-            Social
-          </h2>
+          <h2 class="heading heading-sm main-footer__heading-sm">Social</h2>
 
           <div class="main-footer__social-cont">
             <a
               href="https://www.linkedin.com/in/lidia-scudiero-413372354/"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Lidia scudiero on LinkedIn"
             >
               <img
                 class="main-footer__icon"
                 src="./assets/png/linkedin-ico.png"
-                alt="LinkedIn"
+                alt=""
               />
             </a>
 
@@ -439,11 +564,12 @@
               href="https://github.com/lidiascudiero"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Lidia scudiero on GitHub"
             >
               <img
                 class="main-footer__icon"
                 src="./assets/png/github-ico.png"
-                alt="GitHub"
+                alt=""
               />
             </a>
 
@@ -451,37 +577,33 @@
               href="https://www.youtube.com/@LidiaScudiero"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Lidia scudiero on YouTube"
             >
               <img
                 class="main-footer__icon main-footer__icon--mr-none"
                 src="./assets/png/yt-ico.png"
-                alt="YouTube"
+                alt=""
               />
             </a>
           </div>
         </div>
 
         <div class="main-footer__row main-footer__row-2">
-          <h2 class="heading heading-sm text-lt">
-            Lidia Scudiero
-          </h2>
-
+          <h2 class="heading heading-sm text-lt">Lidia scudiero</h2>
           <p class="main-footer__short-desc">
-            Data Scientist with a background in Cognitive Neuroscience,
+            Data scientist with a background in cognitive neuroscience,
             building interpretable AI and data-driven solutions
             for complex real-world systems.
           </p>
         </div>
-
       </div>
 
       <div class="main-footer__lower">
-        © Copyright 2026. Made by Lidia Scudiero
+        © copyright 2026. Made by Lidia scudiero
       </div>
     </div>
   </footer>
 
   <script src="./index.js"></script>
-
 </body>
 </html>
