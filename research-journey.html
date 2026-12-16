@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+  <title>Research Journey | Lidia Scudiero</title>
+
+  <meta
+    name="description"
+    content="From neuroscience and experimental research to applied AI: an analytical, interdisciplinary approach to building reliable solutions across research and industry."
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    .journey-page h1,
+    .journey-page h2,
+    .journey-page h3 {
+      text-transform: none;
+      letter-spacing: normal;
+    }
+
+    #overview {
+      scroll-margin-top: 12rem;
+    }
+
+    /* Research Journey: additions scoped to this page only. */
+    .journey-page .journey-subtitle {
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.45;
+      margin: 3rem 0 1.4rem;
+    }
+
+    .journey-page .journey-research-list {
+      margin: 1.2rem 0 2.8rem;
+      padding-left: 2.6rem;
+      list-style: disc;
+    }
+
+    .journey-page .journey-research-list li {
+      font-size: 1.8rem;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+
+    .journey-page .journey-inline-link {
+      color: inherit;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      overflow-wrap: anywhere;
+    }
+
+    .journey-page .journey-inline-link:hover,
+    .journey-page .journey-inline-link:focus-visible {
+      opacity: 0.75;
+    }
+
+    .journey-page .journey-closing {
+      font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+      .journey-page .journey-subtitle {
+        font-size: 2rem;
+      }
+
+      .journey-page .journey-research-list li {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+
+<body class="journey-page">
+
+  <!-- ====================================== -->
+  <!-- HEADER -->
+  <!-- ====================================== -->
+
+  <header class="header">
+    <div class="header__content">
+
+      <a href="./index.html" class="header__logo-container">
+        <div class="header__logo-img-cont">
+          <img
+            src="./assets/png/lidia-scudiero.png"
+            alt="Lidia Scudiero"
+            class="header__logo-img"
+          />
+        </div>
+        <span class="header__logo-sub">Lidia Scudiero</span>
+      </a>
+
+      <div class="header__main">
+        <ul class="header__links">
+          <li class="header__link-wrapper">
+            <a href="./index.html" class="header__link">Home</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./index.html#about" class="header__link">About</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./research-journey.html" class="header__link">Research Journey</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./index.html#projects" class="header__link">Projects</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="./index.html#contact" class="header__link">Contact</a>
+          </li>
+        </ul>
+
+        <div class="header__main-ham-menu-cont">
+          <img
+            src="./assets/svg/ham-menu.svg"
+            alt="hamburger menu"
+            class="header__main-ham-menu"
+          />
+          <img
+            src="./assets/svg/ham-menu-close.svg"
+            alt="hamburger menu close"
+            class="header__main-ham-menu-close d-none"
+          />
+        </div>
+      </div>
+
+    </div>
+
+    <div class="header__sm-menu">
+      <div class="header__sm-menu-content">
+        <ul class="header__sm-menu-links">
+          <li class="header__sm-menu-link">
+            <a href="./index.html">Home</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./index.html#about">About</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./research-journey.html">Research Journey</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./index.html#projects">Projects</a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="./index.html#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================== -->
+  <!-- HERO -->
+  <!-- ====================================== -->
+
+  <section class="project-cs-hero">
+    <div class="project-cs-hero__content">
+      <h1 class="heading-primary">From Neuroscience to Applied AI</h1>
+      <div class="project-cs-hero__info">
+        <p class="text-primary">
+          Understanding the brain. Connecting disciplines. Designing solutions.
+        </p>
+      </div>
+      <div class="project-cs-hero__cta">
+        <a href="#overview" class="btn btn--bg">Read the story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================== -->
+  <!-- MAIN CONTENT -->
+  <!-- ====================================== -->
+
+  <section class="project-details">
+    <div class="main-container">
+      <div class="project-details__content">
+        <div class="project-details__content-main">
+
+          <!-- 1. EXPERIMENTAL RESEARCH -->
+          <section id="overview" class="project-details__desc">
+            <h2 class="project-details__content-title">Where It Started: Neuroscience and Experimental Research</h2>
+
+            <p class="project-details__desc-para">
+              My journey began with a fascination for the brain, human cognition and the complex interactions that shape behaviour. Neuroscience taught me to approach problems analytically: formulating hypotheses, questioning assumptions, designing experiments and interpreting evidence.
+            </p>
+
+            <p class="project-details__desc-para">
+              During my university studies, statistics and hands-on data analysis strengthened my interest in quantitative methods. Programming experimental tasks introduced me to something equally compelling: <strong>the possibility of building tools to investigate scientific questions, rather than only analysing their results.</strong>
+            </p>
+
+            <p class="project-details__desc-para">I explored this intersection through several research experiences:</p>
+
+            <ul class="journey-research-list">
+              <li><strong>Human–Computer Interaction and Affective Computing:</strong> In a university project connected to the EMPATHIC research initiative, I recruited underage participants for a chatbot voice-evaluation study, analysed their responses and discussed the findings. This was an early encounter with the potential of intelligent systems and human-centred technology.</li>
+              <li><strong>Collaborative Experimental Research:</strong> In a study on food categorisation and body image, I contributed to experimental design, programming in PsyToolkit, participant recruitment, data collection, statistical analysis and presentation of the results.</li>
+              <li><strong>Independent MSc Thesis Research:</strong> I investigated visual attention and cognitive biases, managing the experimental workflow under academic supervision. The research protocol received approval from my university's ethics committee.</li>
+            </ul>
+
+            <p class="project-details__desc-para">
+              These projects gave me direct experience of the scientific process, from research design to communication, while helping me discover my interest in computational problem-solving.
+            </p>
+
+            <p class="project-details__desc-para">
+              <a class="journey-inline-link" href="https://github.com/lidiascudiero/neuropsy-research-archive" target="_blank" rel="noopener noreferrer">Explore my experimental research archive on GitHub</a>
+            </p>
+          </section>
+
+          <!-- 2. DATA SCIENCE AND AI -->
+          <section class="project-details__desc" id="data-science">
+            <h2 class="project-details__content-title">Expanding My Toolkit: Data Science and AI</h2>
+
+            <p class="project-details__desc-para">
+              I decided to pursue a postgraduate Master's in <strong>Big Data Analytics &amp; AI at the University of Pisa</strong> to combine my scientific background with the technical skills needed to design and develop data-driven solutions.
+            </p>
+
+            <p class="project-details__desc-para">
+              The programme gave me more than programming and machine-learning skills. It exposed me to new application domains and prepared me to work in <strong>international, English-speaking and interdisciplinary environments</strong>, collaborating with people from engineering, computer science, mathematics and the humanities.
+            </p>
+
+            <p class="project-details__desc-para">
+              One example was <a class="journey-inline-link" href="https://balzu.github.io/g4-2025-website/" target="_blank" rel="noopener noreferrer">The Italian Job… of Cybercrime</a>, a collaborative cybersecurity analytics project combining heterogeneous data, NLP, emotion analysis and knowledge representation.
+            </p>
+
+            <p class="project-details__desc-para">
+              Working beyond neuroscience helped me recognise that the same analytical foundations can support very different challenges: understanding complex systems, integrating evidence, identifying meaningful patterns and evaluating the reliability of results.
+            </p>
+
+            <p class="project-details__desc-para">
+              It also strengthened my interest in acting as a <strong>bridge between technical and non-technical perspectives</strong>, helping different specialists work towards a shared solution.
+            </p>
+          </section>
+
+          <!-- 3. INDUSTRIAL R&D -->
+          <section class="project-details__desc" id="industrial-rd">
+            <h2 class="project-details__content-title">From Scientific Questions to Industrial R&amp;D</h2>
+
+            <p class="project-details__desc-para">
+              During my Data Science internship at <strong>Almawave</strong>, I applied this approach to a predictive-maintenance feasibility study involving approximately 7.5 million telemetry records.
+            </p>
+
+            <p class="project-details__desc-para">
+              Working between an industrial client's operational needs and the methodological perspective of academic research taught me to consider not only which algorithms could be developed, but also whether the available data could support meaningful predictions.
+            </p>
+
+            <p class="project-details__desc-para">
+              Discussions with my academic supervisor often extended beyond the immediate problem. For example, we explored how data splitting and model validation would change if the monitored entities were patients with different diagnostic labels rather than machines with different failure histories.
+            </p>
+
+            <p class="project-details__desc-para">
+              <strong>These discussions highlighted how statistical reasoning, machine-learning methodologies and critical evaluation can transfer across industrial and biomedical applications, while remaining sensitive to each domain's assumptions and constraints.</strong>
+            </p>
+
+            <p class="project-details__desc-para">
+              This broader perspective also encouraged me to explore aerospace-related opportunities, including an <strong>ESA Graduate Trainee position in Data Quality</strong>,  which I was honoured to be invited to a video interview. I also explored this field through projects involving technical standards and knowledge-based AI.
+            </p>
+
+            <p class="project-details__desc-para">
+              The experience reinforced my interest in <strong>Research &amp; Development: investigating complex problems, challenging assumptions and designing technically sound solutions with practical value.</strong>
+            </p>
+          </section>
+
+          <!-- 4. COMPUTATIONAL NEUROSCIENCE -->
+          <section class="project-details__desc" id="neuroscience-ai">
+            <h2 class="project-details__content-title">Bringing It Back to the Brain</h2>
+
+            <p class="project-details__desc-para">
+              Exploring different industries has never meant leaving neuroscience behind. Instead, it has helped me identify new ways to connect my original scientific interests with computational technologies.
+            </p>
+
+            <p class="project-details__desc-para">
+              I continued exploring biomedical AI through projects involving physiological signals, EEG-based brain–computer interfaces and experimental Alzheimer's risk stratification, focusing on model validation, generalisation and interpretability.
+            </p>
+
+            <p class="project-details__desc-para">
+              More recently, I completed the <strong>Digital Brain Twins in Clinical Research Fall/Winter School at the Berlin Institute of Health at Charité</strong>, deepening my understanding of computational brain modelling, multimodal biomedical data, scientific ontologies and reproducible research.
+            </p>
+
+            <p class="project-details__desc-para">
+              This experience brought together the areas that increasingly define my interests: <strong>computational neuroscience, knowledge-driven AI, digital health and precision medicine</strong>.
+            </p>
+          </section>
+
+          <!-- 5. HOW I THINK -->
+          <section class="project-details__desc" id="my-approach">
+            <h2 class="project-details__content-title">How I Think and What I Want to Build</h2>
+
+            <p class="project-details__desc-para">
+              I approach problems with the analytical mindset of a researcher and the technical toolkit of a Data Scientist.
+            </p>
+
+            <p class="project-details__desc-para">
+              I am interested in understanding how complex systems work, but even more in <strong>turning that understanding into practical, interpretable and reliable solutions</strong>.
+            </p>
+
+            <p class="project-details__desc-para">
+              I believe in a <em>meeting of minds</em>: bringing together engineers, scientists and humanities specialists, connecting their perspectives and translating complex ideas into shared goals.
+            </p>
+
+            <p class="project-details__desc-para journey-closing">
+              My ambition is to contribute to interdisciplinary R&amp;D, where rigorous scientific thinking, technological development and collaboration come together to solve meaningful problems.
+            </p>
+          </section>
+
+          <div class="project-details__links">
+            <h2 class="project-details__content-title">Explore my work</h2>
+
+            <a href="./index.html#projects" class="btn btn--med btn--theme project-details__links-btn">View projects</a>
+
+            <a href="./index.html#about" class="btn btn--med btn--theme-inv project-details__links-btn">Back to home</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================== -->
+  <!-- FOOTER -->
+  <!-- ====================================== -->
+
+  <footer class="main-footer">
+    <div class="main-container">
+      <div class="main-footer__upper">
+
+        <div class="main-footer__row main-footer__row-1">
+          <h2 class="heading heading-sm main-footer__heading-sm">
+            <span>Social</span>
+          </h2>
+
+          <div class="main-footer__social-cont">
+            <a
+              target="_blank"
+              rel="noreferrer"
+              href="https://www.linkedin.com/in/lidia-scudiero-413372354/"
+            >
+              <img
+                class="main-footer__icon"
+                src="./assets/png/linkedin-ico.png"
+                alt="Lidia Scudiero LinkedIn Profile"
+              />
+            </a>
+
+            <a
+              target="_blank"
+              rel="noreferrer"
+              href="https://github.com/lidiascudiero"
+            >
+              <img
+                class="main-footer__icon"
+                src="./assets/png/github-ico.png"
+                alt="Lidia Scudiero GitHub Profile"
+              />
+            </a>
+
+            <a
+              target="_blank"
+              rel="noreferrer"
+              href="https://www.youtube.com/@LidiaScudiero"
+            >
+              <img
+                class="main-footer__icon main-footer__icon--mr-none"
+                src="./assets/png/yt-ico.png"
+                alt="Lidia Scudiero YouTube Channel"
+              />
+            </a>
+          </div>
+        </div>
+
+        <div class="main-footer__row main-footer__row-2">
+          <h4 class="heading heading-sm text-lt">
+            Lidia Scudiero
+          </h4>
+
+          <p class="main-footer__short-desc">
+            Data Scientist with a background in Cognitive Neuroscience,
+            building interpretable AI and data-driven solutions
+            for complex real-world systems.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="main-footer__lower">
+        &copy; Copyright 2026. Made by
+        <a
+          rel="noreferrer"
+          target="_blank"
+          href="https://linkedin.com/in/lidia-scudiero-413372354/"
+        >
+          Lidia Scudiero
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+
+</body>
+</html>
